@@ -1,0 +1,39 @@
+section {
+    background-color: rgb(255, 255, 255);
+    margin: 20px auto;
+    padding: 20px;
+}
+
+main {
+    width: 80%;
+    margin: auto;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+}
+
+header{
+    background-color: #2c3e50;
+    color: white ;
+    width: 100%;
+    padding: 20px;
+}
+
+strong {
+    color: #f1c40f;
+}
+
+h2 {
+    color:  #2c3e50;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    width: 100%;
+    text-align: center;
+    padding: 30px;
+}
